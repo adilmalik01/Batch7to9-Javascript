@@ -14,6 +14,7 @@ let database_email = "adil@gmail.com";
 let database_password = "12345";
 
 let verify =  user_email == database_email && user_password == database_password;
+console.log(verify);
 
 if(verify){
     console.log("Login");
